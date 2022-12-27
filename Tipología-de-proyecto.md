@@ -10,17 +10,12 @@ Las solicitudes de contribución tienen una regla muy importante que rige todas 
 
 ### Code Contributions
 
-_ 1. Fork the repository on GitHub._
-
-_ 2. Run the tests to confirm they all pass on your system. If they don’t, you’ll need to investigate why they fail. If you’re unable to diagnose this yourself, raise it as a bug report by following the guidelines in this document: [Bug Reports](https://requests.readthedocs.io/en/latest/dev/contributing/#bug-reports)._
-
-_ 3. Write tests that demonstrate your bug or feature. Ensure that they fail._
-
-_ 4. Make your change._
-
-_ 5. Run the entire test suite again, confirming that all tests pass including the ones you just added._
-
-_ 6. Send a GitHub Pull Request to the main repository’s main branch. GitHub Pull Requests are the expected method of code collaboration on this project._
+_1. Fork the repository on GitHub._
+_2. Run the tests to confirm they all pass on your system. If they don’t, you’ll need to investigate why they fail. If you’re unable to diagnose this yourself, raise it as a bug report by following the guidelines in this document: [Bug Reports](https://requests.readthedocs.io/en/latest/dev/contributing/#bug-reports)._
+_3. Write tests that demonstrate your bug or feature. Ensure that they fail._
+_4. Make your change._
+_5. Run the entire test suite again, confirming that all tests pass including the ones you just added._
+_6. Send a GitHub Pull Request to the main repository’s main branch. GitHub Pull Requests are the expected method of code collaboration on this project._
 
 #### Code Review
 Para aceptar las contribuciones de código se tendrá que hacer un Code Review por un equipo y transmitir el feedback de la contribución al contribuyente si es el caso de tener que modificar alguna cosa o no se ajusta a las necesidades, i finalmente se hará el merge a la rama del proyecto con la contribución si dicha es aceptada.
