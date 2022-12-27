@@ -22,17 +22,25 @@ _4. Implementa los cambios necesarios para solventar el problema._
 
 _5. Vuelve a ejecutar los test del repositorio github y los creados en los pasos anteriores y comprueba que pasan los test exitosamente._
 
-_6. Envía un pull request a la rama main del repositor ._
+_6. Envía un pull request a la rama main del proyecto._
 
 #### Code Review
-Para aceptar las contribuciones de código se tendrá que hacer un Code Review por un equipo y transmitir el feedback de la contribución al contribuyente si es el caso de tener que modificar alguna cosa o no se ajusta a las necesidades, i finalmente se hará el merge a la rama del proyecto con la contribución si dicha es aceptada.
+Para aceptar las contribuciones de código se tendrá que hacer un Code Review por un equipo de "mantenimiento" y transmitir el feedback de la contribución al contribuyente si es el caso de tener que modificar alguna cosa o no se ajusta a las necesidades, i finalmente se hará el merge a la rama del proyecto con la contribución si dicha es aceptada.
 
 #### Code Style
-Para hacer los contribuciones de código hay que pasar
+Requests utiliza una colección de herramientas llamada [pre-commit](https://pre-commit.com/) para garantizar que el código base tenga un estilo coherente a medida que crece. 
 
 
 ### Documentation Contributions
 
+¡Las mejoras en la documentación siempre son bienvenidas!
+
+Los archivos de documentación tiene que estar generados en [Sphinx](http://sphinx-doc.org/index.html) y rescritos en [reStructuredText](http://docutils.sourceforge.net/rst.html) las documentación tiene que estar escrita con límite suave de 79 caracteres de ancho en sus archivos de texto y un estilo de prosa semiformal.
+
 ### Bug Reports
 
+En el caso de enviar un Bug Reports hay que comprobar antes en [GitHub issues](https://github.com/psf/requests/issues) para confirmar que el error no se haya informado antes, los bug reports duplicados es una gran perdida de tiempo para el equipo de "mantenimiento".
+
 ### Feature Requests
+
+Las solicitudes están congeladas temporalmente, solo la BDFL puede agregar o aprobar nuevas funciones. El equipo de "mantenimiento" creen que Requests es una pieza de software con funciones completas en este momento.
