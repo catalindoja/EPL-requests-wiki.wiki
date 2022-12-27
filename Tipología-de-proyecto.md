@@ -10,6 +10,8 @@ Las solicitudes de contribución tienen una regla muy importante que rige todas 
 
 ### Code Contributions
 
+_When contributing code, you’ll want to follow this checklist:_
+
 _1. Fork the repository on GitHub._
 
 _2. Run the tests to confirm they all pass on your system. If they don’t, you’ll need to investigate why they fail. If you’re unable to diagnose this yourself, raise it as a bug report by following the guidelines in this document: [Bug Reports](https://requests.readthedocs.io/en/latest/dev/contributing/#bug-reports)._
