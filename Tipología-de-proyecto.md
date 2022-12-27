@@ -8,14 +8,14 @@ Los "project maintainers" tienen la última palabra sobre si una contribución e
 
 Las solicitudes de contribución tienen una regla muy importante que rige todas las formas de contribución, incluido el informe de errores o la solicitud de funciones. Esta regla de oro es “ [sé cordial o sigue tu camino](https://kenreitz.org/essays/2013/01/27/be-cordial-or-be-on-your-way) ”.
 
-# Code Contributions
+### Code Contributions
 
-# Code Review
+### Code Review
 
-# Code Style
+### Code Style
 
-# Documentation Contributions
+### Documentation Contributions
 
-# Bug Reports
+### Bug Reports
 
-# Feature Requests
+### Feature Requests
