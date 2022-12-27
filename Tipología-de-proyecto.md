@@ -10,9 +10,24 @@ Las solicitudes de contribución tienen una regla muy importante que rige todas 
 
 ### Code Contributions
 
+_Fork the repository on GitHub._
+
+_Run the tests to confirm they all pass on your system. If they don’t, you’ll need to investigate why they fail. If you’re unable to diagnose this yourself, raise it as a bug report by following the guidelines in this document: [Bug Reports](https://requests.readthedocs.io/en/latest/dev/contributing/#bug-reports)._
+
+_Write tests that demonstrate your bug or feature. Ensure that they fail._
+
+_Make your change._
+
+_Run the entire test suite again, confirming that all tests pass including the ones you just added._
+
+_Send a GitHub Pull Request to the main repository’s main branch. GitHub Pull Requests are the expected method of code collaboration on this project._
+
 #### Code Review
+Para aceptar las contribuciones de código se tendrá que hacer un Code Review por un equipo y transmitir el feedback de la contribución al contribuyente si es el caso de tener que modificar alguna cosa o no se ajusta a las necesidades, i finalmente se hará el merge a la rama del proyecto con la contribución si dicha es aceptada.
 
 #### Code Style
+Para hacer los contribuciones de código hay que pasar
+
 
 ### Documentation Contributions
 
