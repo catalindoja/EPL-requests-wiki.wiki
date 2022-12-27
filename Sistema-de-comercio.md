@@ -4,8 +4,10 @@ Basicamente en este caso lo que se ofrece por la Python Software Foundation es u
 ## Coste para los usuarios
 No hay un coste relacionado al uso de esta libreria. Pero hay la opción de ser un miembro que da soporte a la fundación entre otras opciones para ofrecer soporte a esta fundación si asi se desea.
 
+Mas información respecto a los tipos de miembros puede ser encontrada [aqui](https://www.python.org/psf/membership-faq/).
+
 ## Metodos de financiamiento
-La Python Software Foundation tiene varias formas de financiar sus proyectos. Entre ellas estan las siguientes: \
+La Python Software Foundation tiene varias formas de financiar sus proyectos. Entre ellas estan las siguientes:
 - El evento de PyCon que organiza la fundación y donde se saca mucho beneficio para ayudar a seguir con el desarrollo.
 - Donaciones de los usuarios.
 - Memberships para la gente que quiere ser un miembro de tipo supporter. [Formulario](https://psfmember.org/python-software-foundation-supporting-member-2/).
@@ -13,5 +15,7 @@ La Python Software Foundation tiene varias formas de financiar sus proyectos. En
 - Intereses en inversiones hechas por la PSF.
 
 ## Modelo de negocio y como obtienen beneficios
+El modelo de negocio se basa bastante en donaciones y en la organización de eventos por la PSF para poder sacar beneficios.
+
 
 ## Licencias y sus implicaciones.
