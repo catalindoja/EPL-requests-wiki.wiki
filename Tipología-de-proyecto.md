@@ -10,9 +10,9 @@ Las solicitudes de contribución tienen una regla muy importante que rige todas 
 
 ### Code Contributions
 
-### Code Review
+#### Code Review
 
-### Code Style
+#### Code Style
 
 ### Documentation Contributions
 
