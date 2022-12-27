@@ -11,11 +11,27 @@ La Python Software Foundation tiene varias formas de financiar sus proyectos. En
 - El evento de PyCon que organiza la fundación y donde se saca mucho beneficio para ayudar a seguir con el desarrollo.
 - Donaciones de los usuarios.
 - Memberships para la gente que quiere ser un miembro de tipo supporter. [Formulario](https://psfmember.org/python-software-foundation-supporting-member-2/).
-- Participación en el Google Summer of Code.ç
+- Participación en el Google Summer of Code.
 - Intereses en inversiones hechas por la PSF.
 
 ## Modelo de negocio y como obtienen beneficios
 El modelo de negocio se basa bastante en donaciones y en la organización de eventos por la PSF para poder sacar beneficios.
 
-
 ## Licencias y sus implicaciones.
+La licencia predominante para esta libreria es la Apache License 2.0. Esta consiste en varios apartados citados a continuación.
+Permisos:
+- Commercial use
+- Modification
+- Distribution
+- Patent use
+- Private use
+
+Limitaciones:
+- Trademark use
+- Liability
+- Warranty
+
+Condiciones:
+- License and copyright notice
+- State changes 
+
