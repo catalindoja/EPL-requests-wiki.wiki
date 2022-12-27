@@ -19,6 +19,7 @@ El modelo de negocio se basa bastante en donaciones y en la organización de eve
 
 ## Licencias y sus implicaciones.
 La licencia predominante para esta libreria es la Apache License 2.0. Esta consiste en varios apartados citados a continuación.
+
 Permisos:
 - Commercial use
 - Modification
