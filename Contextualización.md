@@ -21,5 +21,6 @@ La ultima versión es la 2.28.1, la cuál es relativamente nueva (junio 2022).
 Link al release-history: [https://requests.readthedocs.io/en/latest/community/updates/#release-history](https://requests.readthedocs.io/en/latest/community/updates/#release-history).
 
 ## El estado actual del proyecto
-Hoy en día el proyecto ya esta en la versión 2.28.1. Una de las cosas mas relevantes de estas versiones 2.28.X es que ahora dejaron de dar soporte al python 2.7. El cual ahora queda oficilamente deprecated. \
+Hoy en día el proyecto ya esta en la versión 2.28.1. Una de las cosas mas relevantes de estas versiones 2.28.X es que ahora dejaron de dar soporte al python 2.7. El cual ahora queda oficilamente deprecated.
+
 Por otra parte estan haciendo algunas mejoras de velocidad y estan implementando soporte para el chardet 5.0.0.
