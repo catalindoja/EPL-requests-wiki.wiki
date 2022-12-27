@@ -36,7 +36,7 @@ Condiciones:
 - License and copyright notice.
 - State changes.
 
-
+\
 Luego usando openhub como recurso de información adicional, también se indica una licencia [ISC](https://www.openhub.net/licenses/isc) la cual no figura en el repositorio de github del proyecto. Esta consiste en los puntos citados a continuación.
 
 Permisos:
