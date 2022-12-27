@@ -11,11 +11,14 @@ La principal motivación de este proyecto es hacer más fácil de hacer requests
 
 ## Un poco de historia y estados recientes
 El proyecto surgio a base de frustraciones de los desarolladores. De hecho esto se menciona en la web oficial de requests al apartado de "releases". 
-Oficialmente el proyecto empezó el febrero de 2011. Pero podrámos decir que la primera versión estable (1.0.0) fue sacada al publico el diciembre del 2012. \ En esta versión 1.0.0 hichieron un refactor masivo del codigo entre otras mejoras.
+Oficialmente el proyecto empezó el febrero de 2011. Pero podrámos decir que la primera versión estable (1.0.0) fue sacada al publico el diciembre del 2012. \ 
+En esta versión 1.0.0 hichieron un refactor masivo del codigo entre otras mejoras.
 
 Luego otro salto importante donde cambiaron como funciona la API y por consequencia sacaron la versión 2.0.0, fue en septiembre de 2013.
 
 La ultima versión es la 2.28.1, la cuál es relativamente nueva (junio 2022).
+
+Link al release-history: [https://requests.readthedocs.io/en/latest/community/updates/#release-history](https://requests.readthedocs.io/en/latest/community/updates/#release-history).
 
 ## El estado actual del proyecto
 Hoy en día el proyecto ya esta en la versión 2.28.1. Una de las cosas mas relevantes de estas versiones 2.28.X es que ahora dejaron de dar soporte al python 2.7. El cual ahora queda oficilamente deprecated. \
