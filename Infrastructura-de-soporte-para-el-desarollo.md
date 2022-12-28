@@ -4,14 +4,21 @@ El enlace al repositorio del proyecto es: [https://github.com/psf/requests](http
 
 ## Mecanismos de comunicación
 Segun el Contributor's guide disponible en la web oficial del proyecto requests, hay dos formas de comunicaciones. Directas e indirectas. \
-La directa tiene que ver con contactar a [Nate Prewitt](https://www.nateprewitt.com/), [Ian Cordasco](http://www.coglib.com/~icordasc/), o a [Seth Michael Larson](https://sethmlarson.dev/), los principales mantenedores del proyecto.
+La directa tiene que ver con contactar a [Nate Prewitt](https://www.nateprewitt.com/), [Ian Cordasco](http://www.coglib.com/~icordasc/) o a [Seth Michael Larson](https://sethmlarson.dev/), los principales mantenedores del proyecto.
 
 La segunda tiene que ver con seguir unas guidelines para aportar codigo y los code reviewers ofreceran el feedback adequado. Seguramente esto se hace mediante los comentarios de las pull requests de github.
 
 ## Herramientas de documentación
+La documentación tiene que estar generada en Sphinx y reescrita en reStructuredText.
 
+Link a [Sphinx](http://sphinx-doc.org/). \
+Link a [reStructuredText](http://docutils.sourceforge.net/rst.html).
 
-## Herramienta de control de versiones
+Sphinx utiliza como input HTML, Markdown, reStructuredText, etc. Como output ofrece varias opciones como por ejemplo HTML (incluido Windows HTML Help), LaTeX (para generar PDFs), ePub, Texinfo, paginas de manual y texto simple.
+
+ReStructuredText utiliza como input Markdown text y como output permite generar python docstrings, paginas web simples y standalone documents.
+
+# Herramienta de control de versiones
 
 
 ## Herramienta de tracking de bugs
