@@ -8,4 +8,4 @@ Por otro lado las personas que han contribuido con el desarrollo de la librería
 
 ## Medios para el sistema de donación
 
-Como se ha mencionado en otro apartados hay 2 formas de contribuir, la primer es haciéndote Supporting Member de (python software fundation) y la segunda es aportado a la comunidad ya sean en nuevas funcionalidades de la librería, corrección de errores o elaboración de documentación etc..
+Como se ha mencionado en otro apartados hay 2/3 formas de contribuir, la primera es haciéndote Supporting Member de (python software fundation), la segunda es haciéndote sponsor de la PSF https://www.python.org/psf/sponsorship/ que te da mucho beneficios en la PSF y invitaciones a las PyCon  y la tercera es aportado a la comunidad ya sean en nuevas funcionalidades de la librería, corrección de errores o elaboración de documentación etc..
