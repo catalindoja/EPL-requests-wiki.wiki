@@ -19,6 +19,6 @@ Sphinx utiliza como input HTML, Markdown, reStructuredText, etc. Como output ofr
 ReStructuredText utiliza como input Markdown text y como output permite generar python docstrings, paginas web simples y standalone documents.
 
 # Herramienta de control de versiones
-
+Segun [libraries.io](https://libraries.io/pypi/requests) y como bien se puede tambien intuir, la herramienta que utilizan por defecto los contribuidores del proyecto es Git. Tambien cabe destacar que las persona que quieran desarrollar y aportar codigo estan obligadas a hacer un fork del proyecto antes al igual que se indica en la guidelines.
 
 ## Herramienta de tracking de bugs
