@@ -13,5 +13,7 @@ La mayoría de esta escrito en Python ya que se trata de una librería de PSF pa
 
 ## Tamaño del equipo de desarrollo actual
 
+Como es un proyecto de la 
+
 ## Resultados obtenidos
 
