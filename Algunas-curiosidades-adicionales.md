@@ -9,6 +9,8 @@ Como podemos observar en el repositorio de [github](https://github.com/psf/reque
 5. CSS 1.7%
 6. JavaScript 1.1%
 
+La mayoría de esta escrito en Python ya que se trata de una librería de PSF para Requests html.
+
 ## Tamaño del equipo de desarrollo actual
 
 ## Resultados obtenidos
