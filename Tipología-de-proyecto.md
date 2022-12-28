@@ -37,7 +37,7 @@ Requests utiliza una colección de herramientas llamada [pre-commit](https://pre
 
 ¡Las mejoras en la documentación siempre son bienvenidas!
 
-Los archivos de documentación tiene que estar generados en [Sphinx](http://sphinx-doc.org) y en [reStructuredText](http://docutils.sourceforge.net/rst.html) las documentación tiene que estar escrita con límite suave de 79 caracteres de ancho en sus archivos de texto y un estilo de prosa semiformal.
+Los archivos de documentación tiene que estar escritos en [reStructuredText](http://docutils.sourceforge.net/rst.html) generados en [Sphinx](http://sphinx-doc.org)  las documentación tiene que estar escrita con límite suave de 79 caracteres de ancho en sus archivos de texto y un estilo de prosa semiformal.
 
 ### Bug Reports
 
