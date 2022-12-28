@@ -21,32 +21,32 @@ El modelo de negocio se basa bastante en donaciones y en la organización de eve
 La licencia predominante para esta libreria es la Apache License 2.0. Esta consiste en varios apartados citados a continuación.
 
 Permisos:
-- Commercial use.
-- Modification.
-- Distribution.
-- Patent use.
-- Private use.
+- Uso comercial.
+- Modificación.
+- Distribución.
+- Uso de patents.
+- Uso privado.
 
 Limitaciones:
-- Trademark use.
-- Liability.
-- Warranty.
+- Uso de marca registrada.
+- Responsabilidad.
+- Garantía.
 
 Condiciones:
-- License and copyright notice.
-- State changes.
+- Licencia y la nota de copyright.
+- Cambios de estado.
 
 \
 Luego usando openhub como recurso de información adicional, también se indica una licencia [ISC](https://www.openhub.net/licenses/isc) la cual no figura en el repositorio de github del proyecto. Esta consiste en los puntos citados a continuación.
 
 Permisos:
-- Commercial use.
-- Modification.
-- Distribution.
+- Uso comercial.
+- Modificación.
+- Distribución.
 
 Limitaciones:
-- Liability.
+- Responsabilidad.
 
 Condiciones:
-- Include License.
-- Include copyright.
+- Inlcuir licencia.
+- Incluir copyright.
