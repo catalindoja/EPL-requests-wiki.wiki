@@ -18,3 +18,8 @@ Como es un proyecto FOSS el quipo de desarrollo son los propios contribuidores, 
 ## Resultados obtenidos
 
 Links de información:
+
+[Nate Prewitt](https://www.nateprewitt.com/) , [Ian Cordasco](http://www.coglib.com/~icordasc/), [Seth Michael Larson](https://sethmlarson.dev/)
+
+
+
