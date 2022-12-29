@@ -23,5 +23,9 @@ Links de información:
 
 [Python Software Foundation](https://www.python.org/psf/summary/)
 
+[Request for Humans](https://requests.readthedocs.io/en/latest/)
 
+[OpenHub](https://www.openhub.net/p/requests)
+
+[Libraries](https://libraries.io/pypi/requests)
 
