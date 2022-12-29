@@ -23,7 +23,7 @@ Links de información:
 
 [Python Software Foundation](https://www.python.org/psf/summary/)
 
-[Requests: HTTP for Humans™](https://requests.readthedocs.io/en/latest/)
+[Requests HTTP for Humans™](https://requests.readthedocs.io/en/latest/)
 
 [OpenHub](https://www.openhub.net/p/requests)
 
