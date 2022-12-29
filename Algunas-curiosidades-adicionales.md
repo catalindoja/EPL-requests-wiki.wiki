@@ -21,7 +21,7 @@ Links de información:
 
 [Nate Prewitt](https://www.nateprewitt.com/) , [Ian Cordasco](http://www.coglib.com/~icordasc/), [Seth Michael Larson](https://sethmlarson.dev/)
 
-(Python Software Foundation)(https://www.python.org/psf/summary/)
+[Python Software Foundation](https://www.python.org/psf/summary/)
 
 
 
