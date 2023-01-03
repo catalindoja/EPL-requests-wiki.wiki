@@ -6,6 +6,8 @@ Requests se basa en hacer peticiones RESTful a APIs y en cambio requests-html es
 
 ## Comparativa de lenguajes de programación
 
+Para hacer la comparativa nos hemos basado en los datos de openhub de [requests](https://www.openhub.net/p/requests/analyses/latest/languages_summary) y [requests-html](https://www.openhub.net/p/requests-html/analyses/latest/languages_summary) ya que GitHub muestra que el repositorio usa un +99% Python.
+
 | Lenguaje de programación | requests | requests-html |
 |---|---|---|
 | Python | 90% | 54.5% |
