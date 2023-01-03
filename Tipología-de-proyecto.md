@@ -1,5 +1,7 @@
 ## Modelo de desarrollo de proyectos
 
+En el caso de la librería requests, estamos delante de un modelo de tipo Foundation, ya que detrás de este proyecto tenemos a la Python Software Foundation.
+
 ## Estructura social
 
 Según la licencia del apache 2.0 hay miembros del proyecto que son los encargados del mantenimiento del proyecto y la toma de decisiones, en este caso los principales son [Nate Prewitt](https://www.nateprewitt.com/) , [Ian Cordasco](http://www.coglib.com/~icordasc/), [Seth Michael Larson](https://sethmlarson.dev/), entro otros.
