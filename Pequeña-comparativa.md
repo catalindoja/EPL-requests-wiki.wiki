@@ -1,6 +1,6 @@
 ## Pequeña comparativa con otros proyectos que cumplan características similares en la misma Forge
 
-Como queríamos un proyecto de la misma forja decidimos ir a los proyectos de la PSF y escogimos requests-html ya que hacen en cierto punto funciones similares, pero requests-html es mas especifica en su uso.
+Como queríamos un proyecto de la misma forja, decidimos ir a los proyectos de la PSF y escogimos requests-html. Ya que hacen en cierto punto funciones similares, pero requests-html es mas especifica en su uso.
 
 Requests se basa en hacer peticiones RESTful a APIs y en cambio requests-html es mas para web scraping y ofrece soporte completo para JavaScript y también soporta CSS.
 
