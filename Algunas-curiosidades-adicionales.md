@@ -15,7 +15,13 @@ La gran parte esta escrito en Python ya que se trata de una librería de PSF par
 
 Como es un proyecto FOSS el quipo de desarrollo son los propios contribuidores, aparte de los que iniciaros el proyecto que son [Nate Prewitt](https://www.nateprewitt.com/) , [Ian Cordasco](http://www.coglib.com/~icordasc/), [Seth Michael Larson](https://sethmlarson.dev/)
 
+Hay un total de 617 contribuidores actualmente.
+
 ## Resultados obtenidos
+
+Hay más de 7202 linías de código y 6134 commits.
+
+Hay un total de 100 ficheros y 14 carpetas.
 
 Links de información:
 
