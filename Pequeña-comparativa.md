@@ -6,7 +6,7 @@ Requests se basa en hacer peticiones RESTful a APIs y en cambio requests-html es
 
 ## Comparativa de lenguajes de programación
 
-Para hacer la comparativa nos hemos basado en los datos de openhub de [requests](https://www.openhub.net/p/requests/analyses/latest/languages_summary) y [requests-html](https://www.openhub.net/p/requests-html/analyses/latest/languages_summary) ya que GitHub muestra que el repositorio usa un +99% Python.
+Para hacer la comparativa se usaron los datos de openhub de [requests](https://www.openhub.net/p/requests/analyses/latest/languages_summary) y [requests-html](https://www.openhub.net/p/requests-html/analyses/latest/languages_summary) ya que GitHub muestra que el repositorio usa un +99% Python.
 
 | Lenguaje de programación | requests | requests-html |
 |---|---|---|
@@ -19,5 +19,17 @@ Para hacer la comparativa nos hemos basado en los datos de openhub de [requests]
 
 ## Comparativa de repositorios de GitHub (stars y volumen de forks)
 
+Utilizando GitHub se puede conseguir la siguiente información.
+
+| Tipo | requests | requests-html |
+|---|---|---|
+| Forks | 8900+ | 916 |
+| Stars | 48800+ | 12900+ |
+| Número de ficheros | 100 | 23 |
+| Número de líneas de código | 7202+ | 1573 |
 
 ## Comparativa de licencias.
+
+Requests tiene una [licencia Apache 2.0](https://github.com/psf/requests/blob/main/LICENSE) al igual que se fue mencionando con anterioridad en otras paginas de esta Wiki.
+
+Requests-html en cambio utiliza una [licencia MIT](https://github.com/psf/requests-html/blob/master/LICENSE).
