@@ -1,4 +1,3 @@
-Welcome to the EPL-requests wiki!
 
 Para conocer mas los objetivos del proyecto y su estado actual consulte la siguiente pagina [Contextualización](https://github.com/catalindoja/EPL-requests-wiki/wiki/Contextualizaci%C3%B3n)
 
