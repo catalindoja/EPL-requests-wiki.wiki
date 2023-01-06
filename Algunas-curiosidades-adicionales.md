@@ -1,6 +1,6 @@
 ## Lenguaje de programación
 
-Como podemos observar en el repositorio de [github](https://github.com/psf/requests) y en la pagina web de [openhub](https://www.openhub.net/p/requests/analyses/latest/languages_summary)
+Como podemos observar en el repositorio de [github](https://github.com/psf/requests) y en la página web de [openhub](https://www.openhub.net/p/requests/analyses/latest/languages_summary)
 
 1. Python 90%
 2. DOS batch script 2,3%
