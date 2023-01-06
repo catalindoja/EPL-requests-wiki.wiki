@@ -1,13 +1,13 @@
 ## Productos y servicios ofrecidos
-Basicamente en este caso lo que se ofrece por la Python Software Foundation es una libreria de python para poder hacer las peticiones http de forma más comoda en python. 
+Básicamente en este caso lo que se ofrece por la Python Software Foundation es una librería de python para poder hacer las peticiones http de forma más comoda en python. 
 
 ## Coste para los usuarios
-No hay un coste relacionado al uso de esta libreria. Pero hay la opción de ser un miembro que da soporte a la fundación entre otras opciones para ofrecer soporte a esta fundación si asi se desea.
+No hay un coste relacionado al uso de esta librería. Pero hay la opción de ser un miembro que da soporte a la fundación entre otras opciones para ofrecer soporte a esta fundación si así se desea.
 
-Mas información respecto a los tipos de miembros puede ser encontrada [aqui](https://www.python.org/psf/membership-faq/).
+Más información respecto a los tipos de miembros puede ser encontrada [aquí](https://www.python.org/psf/membership-faq/).
 
 ## Metodos de financiamiento
-La Python Software Foundation tiene varias formas de financiar sus proyectos. Entre ellas estan las siguientes:
+La Python Software Foundation tiene varias formas de financiar sus proyectos. Entre ellas están las siguientes:
 - El evento de PyCon que organiza la fundación y donde se saca mucho beneficio para ayudar a seguir con el desarrollo.
 - Donaciones de los usuarios.
 - Memberships para la gente que quiere ser un miembro de tipo supporter. [Formulario](https://psfmember.org/python-software-foundation-supporting-member-2/).
@@ -18,7 +18,7 @@ La Python Software Foundation tiene varias formas de financiar sus proyectos. En
 El modelo de negocio se basa bastante en donaciones y en la organización de eventos por la PSF para poder sacar beneficios.
 
 ## Licencias y sus implicaciones.
-La licencia predominante para esta libreria es la Apache License 2.0. Esta consiste en varios apartados citados a continuación.
+La licencia predominante para esta librería es la Apache License 2.0. Esta consiste en varios apartados citados a continuación.
 
 Permisos:
 - Uso comercial.
@@ -37,7 +37,7 @@ Condiciones:
 - Cambios de estado.
 
 \
-Luego usando openhub como recurso de información adicional, también se indica una licencia [ISC](https://www.openhub.net/licenses/isc) la cual no figura en el repositorio de github del proyecto. Esta consiste en los puntos citados a continuación.
+Luego usando openhub como recurso de información adicional, también se indica una licencia [ISC](https://www.openhub.net/licenses/isc) la cuál no figura en el repositorio de github del proyecto. Esta consiste en los puntos citados a continuación.
 
 Permisos:
 - Uso comercial.
