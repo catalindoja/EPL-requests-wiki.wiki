@@ -4,11 +4,11 @@ En el caso de la librería requests, estamos delante de un modelo de tipo Founda
 
 ## Estructura social
 
-Según la licencia del apache 2.0 hay miembros del proyecto que son los encargados del mantenimiento del proyecto y la toma de decisiones, en este caso los principales son [Nate Prewitt](https://www.nateprewitt.com/) , [Ian Cordasco](http://www.coglib.com/~icordasc/), [Seth Michael Larson](https://sethmlarson.dev/), entro otros.
+Según la licencia del apache 2.0 hay miembros del proyecto que son los encargados del mantenimiento del proyecto y la toma de decisiones, en este caso los principales son [Nate Prewitt](https://www.nateprewitt.com/) , [Ian Cordasco](http://www.coglib.com/~icordasc/), [Seth Michael Larson](https://sethmlarson.dev/), entre otros.
 
 ## Organización y estructura social, toma de decisiones y política de contribución
 
-Los "project maintainers" tienen la última palabra sobre si una contribución es adecuada o no para el proyecto. Todas las contribuciones serán consideradas cuidadosamente, pero también existe la posibilidad de ser rechazadas porque no se ajustan a las metas o necesidades actuales del proyecto.
+Los "project maintaineras" tienen la última palabra sobre si una contribución es adecuada o no para el proyecto. Todas las contribuciones serán consideradas cuidadosamente, pero también existe la posibilidad de ser rechazadas porque no se ajustan a las metas o necesidades actuales del proyecto.
 
 Las solicitudes de contribución tienen una regla muy importante que rige todas las formas de contribución, incluido el informe de errores o la solicitud de funciones. Esta regla de oro es “ [sé cordial o sigue tu camino](https://kenreitz.org/essays/2013/01/27/be-cordial-or-be-on-your-way) ”.
 
