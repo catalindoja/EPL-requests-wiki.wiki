@@ -1,6 +1,6 @@
 ## Pequeña comparativa con otros proyectos que cumplan características similares en la misma Forge
 
-Como queríamos un proyecto de la misma forja, decidimos ir a los proyectos de la PSF y escogimos requests-html. Ya que hacen en cierto punto funciones similares, pero requests-html es mas especifica en su uso.
+Como queríamos un proyecto de la misma forja, decidimos ir a los proyectos de la PSF y escogimos requests-html. Ya que hacen en cierto punto funciones similares, pero requests-html es más específica en su uso.
 
 Requests se basa en hacer peticiones RESTful a APIs y en cambio requests-html es mas para web scraping y ofrece soporte completo para JavaScript y también soporta CSS.
 
@@ -30,6 +30,6 @@ Utilizando GitHub se puede conseguir la siguiente información.
 
 ## Comparativa de licencias.
 
-Requests tiene una [licencia Apache 2.0](https://github.com/psf/requests/blob/main/LICENSE) al igual que se fue mencionando con anterioridad en otras paginas de esta Wiki.
+Requests tiene una [licencia Apache 2.0](https://github.com/psf/requests/blob/main/LICENSE) al igual que se fue mencionando con anterioridad en otras páginas de esta Wiki.
 
 Requests-html en cambio utiliza una [licencia MIT](https://github.com/psf/requests-html/blob/master/LICENSE).
