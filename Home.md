@@ -5,7 +5,7 @@ Si desear conocer más de la infraestructura de soporte para el desarrollo, meca
 
 Si desea conocer más del sistema de comercio, métodos de financiamiento y licencias consulte la siguiente página [Sistema de comercio](https://github.com/catalindoja/EPL-requests-wiki/wiki/Sistema-de-comercio)
 
-Si desea conocer mas de la Tipología del proyecto tal como la estructura social, la toma de decisiones y los requisitos para contribuir con el proyecto  consulte la siguiente pagina [Tipología de proyecto](https://github.com/catalindoja/EPL-requests-wiki/wiki/Tipolog%C3%ADa-de-proyecto)
+Si desea conocer mas de la Tipología del proyecto tal como la estructura social, la toma de decisiones y los requisitos para contribuir con el proyecto  consulte la siguiente página [Tipología de proyecto](https://github.com/catalindoja/EPL-requests-wiki/wiki/Tipolog%C3%ADa-de-proyecto)
 
 Si desea conocer más de la Comunidad del proyecto donde se explica el tamaño de la comunidad y diferentes formas de contribuir con el proyecto consulte la siguiente página [Comunidad](https://github.com/catalindoja/EPL-requests-wiki/wiki/Comunidad)
 
