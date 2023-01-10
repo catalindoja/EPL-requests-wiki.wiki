@@ -1,7 +1,7 @@
 
 Para conocer más los objetivos del proyecto y su estado actual consulte la siguiente página [Contextualización](https://github.com/catalindoja/EPL-requests-wiki/wiki/Contextualizaci%C3%B3n)
 
-Si desear conocer más de la infraestructura de soporte para el desarrollo, mecanismos de comunicación y herramientas de control consulte la siguiente página [Infraestructura de soporte para el desarollo](https://github.com/catalindoja/EPL-requests-wiki/wiki/Infrastructura-de-soporte-para-el-desarollo)
+Si desea conocer más de la infraestructura de soporte para el desarrollo, mecanismos de comunicación y herramientas de control consulte la siguiente página [Infraestructura de soporte para el desarollo](https://github.com/catalindoja/EPL-requests-wiki/wiki/Infrastructura-de-soporte-para-el-desarollo)
 
 Si desea conocer más del sistema de comercio, métodos de financiamiento y licencias consulte la siguiente página [Sistema de comercio](https://github.com/catalindoja/EPL-requests-wiki/wiki/Sistema-de-comercio)
 
